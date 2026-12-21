@@ -1,6 +1,6 @@
 Summary:	A collection manager
 Name:		tellico
-Version:		4.3.1
+Version:		4.3.2
 Release:		1
 Epoch:	3
 License:	GPL-2.0-or-later
@@ -14,8 +14,8 @@ BuildRequires:	gettext
 BuildRequires:	imagemagick
 BuildRequires:	make
 BuildRequires:	qt6-cmake
-BuildRequires:cmake(kcddb6)
-BuildRequires:cmake(kcompactdisc6)
+BuildRequires:	cmake(kcddb6)
+BuildRequires:	cmake(kcompactdisc6)
 BuildRequires:	cmake(KF6Archive)
 BuildRequires:	cmake(KF6Codecs)
 BuildRequires:	cmake(KF6ColorScheme)
@@ -40,8 +40,6 @@ BuildRequires:	cmake(KF6Sonnet)
 BuildRequires:	cmake(KF6TextWidgets)
 BuildRequires:	cmake(KF6XmlGui)
 BuildRequires:	cmake(KPim6Libkdepim)
-# Not provided yet
-#BuildRequires:	yaz-devel
 BuildRequires:	pkgconfig(cups)
 BuildRequires:	pkgconfig(exempi-2.0)
 BuildRequires:	pkgconfig(gl)
@@ -65,6 +63,7 @@ BuildRequires:	pkgconfig(Qt6Xml)
 BuildRequires:	pkgconfig(taglib)
 BuildRequires:	pkgconfig(x11)
 BuildRequires:	pkgconfig(xext)
+BuildRequires:	pkgconfig(yaz)
 Requires(post,postun):	desktop-file-utils
 
 %description
